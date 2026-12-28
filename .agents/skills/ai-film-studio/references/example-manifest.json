@@ -1,0 +1,45 @@
+{
+  "project_id": "demo",
+  "episode_id": "E01",
+  "fps": 24,
+  "target_frames": 240,
+  "stage": "G3",
+  "assets": [
+    {
+      "id": "C01",
+      "version": "v1",
+      "approved": false
+    },
+    {
+      "id": "S01",
+      "version": "v1",
+      "approved": false
+    }
+  ],
+  "shots": [
+    {
+      "id": "E01-S001",
+      "start_frame": 0,
+      "end_frame": 120,
+      "asset_ids": [
+        "C01",
+        "S01"
+      ],
+      "status": "draft",
+      "version": "v1"
+    },
+    {
+      "id": "E01-S002",
+      "start_frame": 120,
+      "end_frame": 240,
+      "asset_ids": [
+        "C01",
+        "S01"
+      ],
+      "status": "draft",
+      "version": "v1"
+    }
+  ],
+  "issues": [],
+  "approval_evidence": {}
+}
