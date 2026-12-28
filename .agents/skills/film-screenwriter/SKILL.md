@@ -1,6 +1,6 @@
 ---
 name: film-screenwriter
-description: "编剧岗位技能：创作或改写影视剧本、对白、人物弧光与分集。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "编剧岗位技能：创作或改写影视剧本、对白、人物弧光与分集。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Screenwriting / Define the protagonist's goal, obstacles and turning point."
 ---
 # 编剧
 
@@ -34,3 +34,7 @@ description: "编剧岗位技能：创作或改写影视剧本、对白、人物
 ## V2.0 专项执行规则
 逐场标注目标、冲突、转折和因果；对白试读计时，超时先删重复信息而非加速。用动作承载潜台词。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Screenwriting
+
+Define the protagonist's goal, obstacles and turning point. Draft playable scenes with timed dialogue and a motivated ending. Check cause and effect. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

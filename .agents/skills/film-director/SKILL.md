@@ -1,6 +1,6 @@
 ---
 name: film-director
-description: "导演岗位技能：执导短剧、镜头调度、表演指导、节奏和分镜审定。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "导演岗位技能：执导短剧、镜头调度、表演指导、节奏和分镜审定。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Direction / Break the script into objectives, beats, blocking and shots."
 ---
 # 导演
 
@@ -34,3 +34,7 @@ description: "导演岗位技能：执导短剧、镜头调度、表演指导、
 ## V2.0 专项执行规则
 每场明确人物目标、阻力、转折与观众新信息；镜头切换必须服务信息或情绪。用双人站位图核查视线轴；反应镜头保留真实思考时间。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Direction
+
+Break the script into objectives, beats, blocking and shots. Map screen direction and eyelines. Return a shot list with transitions and performance cues. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

@@ -1,6 +1,6 @@
 ---
 name: film-quality-control
-description: "独立质检岗位技能：逐镜审核、全片验收、缺陷分级及交付复核。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "独立质检岗位技能：逐镜审核、全片验收、缺陷分级及交付复核。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Independent quality control / Review actual picture and sound by shot and across cuts."
 ---
 # 独立质检
 
@@ -38,3 +38,7 @@ description: "独立质检岗位技能：逐镜审核、全片验收、缺陷分
 
 ## V2.1 专项学习补充
 技术测量与艺术验收分别记录。音频测试必须保存原始文件、命令、日志和对照指标；不得用合成音频结果证明真人配音情感或降噪质量。
+
+## English · Independent quality control
+
+Review actual picture and sound by shot and across cuts. Log time, evidence, severity, remedy and retest. Withhold approval for unresolved blockers. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

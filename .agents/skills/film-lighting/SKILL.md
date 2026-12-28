@@ -1,6 +1,6 @@
 ---
 name: film-lighting
-description: "灯光岗位技能：设计自然光、室内光、明暗关系和跨镜头照明。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "灯光岗位技能：设计自然光、室内光、明暗关系和跨镜头照明。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Lighting / Identify motivated sources, direction, contrast and color temperature."
 ---
 # 灯光
 
@@ -37,3 +37,7 @@ description: "灯光岗位技能：设计自然光、室内光、明暗关系和
 
 ## V2.1 专项学习补充
 依据 ARRI 手册第13页：补光优先使用扩散或反射光；检查是否产生反向第二重硬阴影。锁定场景主光的世界坐标，反打时不可机械锁定画面左右。此规则尚未经真人素材验证。
+
+## English · Lighting
+
+Identify motivated sources, direction, contrast and color temperature. Match shadows and skin between angles. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

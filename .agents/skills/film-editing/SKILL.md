@@ -1,6 +1,6 @@
 ---
 name: film-editing
-description: "剪辑岗位技能：粗剪、精剪、节奏控制、时间线和成片输出。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "剪辑岗位技能：粗剪、精剪、节奏控制、时间线和成片输出。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Editing / Map selects to narrative beats."
 ---
 # 剪辑
 
@@ -34,3 +34,7 @@ description: "剪辑岗位技能：粗剪、精剪、节奏控制、时间线和
 ## V2.0 专项执行规则
 先锁叙事再做节奏，检查动作匹配、反应镜头及 J/L cut；音画提前或延后须有叙事目的。参考 S1。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Editing
+
+Map selects to narrative beats. Cut on motivated action and reaction, then check timing, screen direction and sound bridges. Return an edit decision list. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

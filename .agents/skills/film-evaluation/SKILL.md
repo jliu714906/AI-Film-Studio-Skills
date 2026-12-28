@@ -1,6 +1,6 @@
 ---
 name: film-evaluation
-description: "升级评估。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。"
+description: "升级评估。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。 Evaluation / Compare baseline and candidate under matched conditions."
 ---
 # 升级评估
 
@@ -15,3 +15,7 @@ description: "升级评估。仅在用户明确要求技能学习、研究或更
 
 ## 约束
 不启动定时任务，不消耗商业生成额度，不虚报测试或安装。缺失输入标为待核实。
+
+## English · Evaluation
+
+Compare baseline and candidate under matched conditions. Record metrics, subjective observations, regressions and limitations. Only on explicit request. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

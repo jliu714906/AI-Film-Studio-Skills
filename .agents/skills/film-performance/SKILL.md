@@ -1,6 +1,6 @@
 ---
 name: film-performance
-description: "演员表演指导岗位技能：主演、特约、群演和替身的表演、动作、神情和口型设计。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "演员表演指导岗位技能：主演、特约、群演和替身的表演、动作、神情和口型设计。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Performance coaching / Mark intention, breath, gaze, gesture, line timing and reaction for each actor."
 ---
 # 演员表演指导
 
@@ -35,3 +35,7 @@ description: "演员表演指导岗位技能：主演、特约、群演和替身
 ## V2.0 专项执行规则
 每句设计刺激→理解→反应→行动节拍，标记视线目标、手部动作和呼吸；避免无动机的连续眨眼、点头和夸张表情。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Performance coaching
+
+Mark intention, breath, gaze, gesture, line timing and reaction for each actor. Check continuity across cuts and return a beat sheet. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

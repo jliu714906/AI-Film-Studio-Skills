@@ -1,6 +1,6 @@
 ---
 name: film-skill-evolution
-description: "技能版本升级。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。"
+description: "技能版本升级。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。 Skill maintenance / Require explicit update authorization."
 ---
 # 技能版本升级
 
@@ -15,3 +15,7 @@ description: "技能版本升级。仅在用户明确要求技能学习、研究
 
 ## 约束
 不启动定时任务，不消耗商业生成额度，不虚报测试或安装。缺失输入标为待核实。
+
+## English · Skill maintenance
+
+Require explicit update authorization. Preserve a backup, use evaluated evidence, test proposed changes and document rollback before adoption. Only on explicit request. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

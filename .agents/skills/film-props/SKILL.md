@@ -1,6 +1,6 @@
 ---
 name: film-props
-description: "道具岗位技能：设计与管理关键道具、手持物品及状态连戏。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "道具岗位技能：设计与管理关键道具、手持物品及状态连戏。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Props / Assign prop IDs and record owner, hand, orientation, condition and changes at each cut."
 ---
 # 道具
 
@@ -34,3 +34,7 @@ description: "道具岗位技能：设计与管理关键道具、手持物品及
 ## V2.0 专项执行规则
 道具记录持有人、左右手、朝向、位置、损耗与前后状态；未经剧情事件不得突变。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Props
+
+Assign prop IDs and record owner, hand, orientation, condition and changes at each cut. Flag impossible transfers. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

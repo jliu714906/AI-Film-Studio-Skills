@@ -1,6 +1,6 @@
 ---
 name: film-subtitles
-description: "字幕岗位技能：转写、字幕时间码、双语翻译及安全区排版。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "字幕岗位技能：转写、字幕时间码、双语翻译及安全区排版。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Subtitling / Transcribe verified speech, time readable lines, translate meaning and check names, safe areas and overlap."
 ---
 # 字幕
 
@@ -34,3 +34,7 @@ description: "字幕岗位技能：转写、字幕时间码、双语翻译及安
 ## V2.0 专项执行规则
 逐句核对实际对白、断句、可读时长与画面安全区；双语分层，避免遮挡表演关键区域。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Subtitling
+
+Transcribe verified speech, time readable lines, translate meaning and check names, safe areas and overlap. Return timed captions or flag missing timecodes. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

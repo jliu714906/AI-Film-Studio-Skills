@@ -1,6 +1,6 @@
 ---
 name: film-dubbing
-description: "配音统筹岗位技能：角色声线、情绪配音、对白时码及口型同步。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "配音统筹岗位技能：角色声线、情绪配音、对白时码及口型同步。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Dialogue and lip sync / Assign authorized voices."
 ---
 # 配音统筹
 
@@ -34,3 +34,7 @@ description: "配音统筹岗位技能：角色声线、情绪配音、对白时
 ## V2.0 专项执行规则
 逐句标注潜台词、对象、情绪转折、重音、停顿和口型锚点；先试听再对齐，避免机械朗读。口型误差需实际逐帧核查，不以文本推断通过。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Dialogue and lip sync
+
+Assign authorized voices. Mark subtext, breath, stress, pauses and lip closures. Audition a short line and check against actual frames before claiming sync. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

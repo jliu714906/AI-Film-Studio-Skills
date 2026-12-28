@@ -1,6 +1,6 @@
 ---
 name: film-training
-description: "专项训练。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。"
+description: "专项训练。仅在用户明确要求技能学习、研究或更新时使用，或由手动升级流程分派。 Practice design / Choose a weak point, a baseline and a controlled exercise."
 ---
 # 专项训练
 
@@ -18,3 +18,7 @@ description: "专项训练。仅在用户明确要求技能学习、研究或更
 
 ## V2.1 专项学习补充
 本轮仅技术实训：合成音频增益与静音检测对照。真实表演、口型、灯光和连续性素材缺失时标为待验证，不得给出虚构艺术分数。
+
+## English · Practice design
+
+Choose a weak point, a baseline and a controlled exercise. Change one variable and keep the same evaluation material. Only on explicit request. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

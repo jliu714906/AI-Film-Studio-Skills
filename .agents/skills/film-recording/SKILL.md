@@ -1,6 +1,6 @@
 ---
 name: film-recording
-description: "录音岗位技能：同期声检查、对白清理、音频测量和录音计划。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "录音岗位技能：同期声检查、对白清理、音频测量和录音计划。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Location sound / Check available tracks for clipping, noise and room tone."
 ---
 # 录音
 
@@ -37,3 +37,7 @@ description: "录音岗位技能：同期声检查、对白清理、音频测量
 
 ## V2.1 专项学习补充
 使用 FFmpeg ebur128=peak=true 测量综合响度和真峰值；silencedetect 标记低电平区间，阈值与最短时长必须记录。静音检测不是杂音识别，响度不是对白清晰度。
+
+## English · Location sound
+
+Check available tracks for clipping, noise and room tone. Log timestamps and propose repair or pickup recording. Report only measured levels. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

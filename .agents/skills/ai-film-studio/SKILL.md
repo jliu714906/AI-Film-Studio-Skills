@@ -1,6 +1,6 @@
 ---
 name: ai-film-studio
-description: "AI影视工作室总控。用于启动、推进或审核AI真人短剧、漫剧、微电影与影视短片的全流程制作，按需协调独立岗位、版本、验收关卡和交付；单岗位任务应调用对应专业技能。"
+description: "AI影视工作室总控。用于启动、推进或审核AI真人短剧、漫剧、微电影与影视短片的全流程制作，按需协调独立岗位、版本、验收关卡和交付；单岗位任务应调用对应专业技能。 Film production coordinator / Route requests to the relevant roles."
 ---
 # AI影视工作室 · 总控
 
@@ -44,3 +44,7 @@ description: "AI影视工作室总控。用于启动、推进或审核AI真人�
 
 ## V2.0 手动升级入口
 仅收到明确更新指令时，依次调用 film-research、film-case-study、film-knowledge-base、film-training、film-evaluation、film-skill-evolution。参阅 [来源登记](references/learning-sources.md)。禁止自动定时学习。
+
+## English · Film production coordinator
+
+Route requests to the relevant roles. Track brief, script, assets, shot cards, risky pilot shots, production, post, QC and publicity in order. Stop at missing approval or unresolved critical defects. Return stage, evidence, blockers and next action. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

@@ -1,6 +1,6 @@
 ---
 name: film-casting
-description: "选角与演员统筹岗位技能：主演、特约、群演、替身选角及角色身份锁定。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "选角与演员统筹岗位技能：主演、特约、群演、替身选角及角色身份锁定。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Casting / Link character IDs to approved references, age range, physical traits and doubles."
 ---
 # 选角与演员统筹
 
@@ -34,3 +34,7 @@ description: "选角与演员统筹岗位技能：主演、特约、群演、替
 ## V2.0 专项执行规则
 冻结角色正侧面、全身、身高关系与服装版本；双人同框测试身份互换风险。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Casting
+
+Link character IDs to approved references, age range, physical traits and doubles. Record permissions and flag identity drift. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

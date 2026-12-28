@@ -1,6 +1,6 @@
 ---
 name: film-vfx
-description: "特效岗位技能：合成、擦除、视觉特效、画面修复和特效验收。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "特效岗位技能：合成、擦除、视觉特效、画面修复和特效验收。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Visual effects / Plan plates, tracking, masks and compositing."
 ---
 # 特效
 
@@ -34,3 +34,7 @@ description: "特效岗位技能：合成、擦除、视觉特效、画面修复
 ## V2.0 专项执行规则
 修复前记录遮挡、运动、光影和边缘；修复后逐帧检查漂移、闪烁、边缘及运动模糊。参考 S1。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Visual effects
+
+Plan plates, tracking, masks and compositing. Check edges, occlusion, shadows and temporal stability at normal speed and frame by frame. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

@@ -1,6 +1,6 @@
 ---
 name: film-behind-the-scenes
-description: "花絮与剧照岗位技能：剧照选取、制作花絮、幕后素材和发布素材整理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "花絮与剧照岗位技能：剧照选取、制作花絮、幕后素材和发布素材整理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Stills and making-of / Select authorized stills and production notes."
 ---
 # 花絮与剧照
 
@@ -34,3 +34,7 @@ description: "花絮与剧照岗位技能：剧照选取、制作花絮、幕后
 ## V2.0 专项执行规则
 花絮须区分真实制作记录和模拟幕后，不伪造拍摄现场；核对素材授权。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Stills and making-of
+
+Select authorized stills and production notes. Record shot IDs, credits and usage limits. Label reconstructions clearly. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

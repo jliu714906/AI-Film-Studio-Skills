@@ -1,6 +1,6 @@
 ---
 name: film-color-grading
-description: "调色岗位技能：镜头色彩匹配、曝光修正、电影化色彩和输出色彩管理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "调色岗位技能：镜头色彩匹配、曝光修正、电影化色彩和输出色彩管理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Color grading / Check source color space, exposure and white balance before matching shots."
 ---
 # 调色
 
@@ -34,3 +34,7 @@ description: "调色岗位技能：镜头色彩匹配、曝光修正、电影化
 ## V2.0 专项执行规则
 先确认输入色彩空间，再做曝光白平衡、镜头匹配、风格处理；用示波器与肤色观察复核，避免重复 LUT。参考 S1。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Color grading
+
+Check source color space, exposure and white balance before matching shots. Preserve skin and verify the export on scopes where available. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

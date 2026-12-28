@@ -1,6 +1,6 @@
 ---
 name: film-art-direction
-description: "美术指导岗位技能：场景设计、环境陈设、年代风格与美术统一。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "美术指导岗位技能：场景设计、环境陈设、年代风格与美术统一。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Production design / Map rooms, doors, windows, furniture, era and palette from approved views."
 ---
 # 美术指导
 
@@ -34,3 +34,7 @@ description: "美术指导岗位技能：场景设计、环境陈设、年代风
 ## V2.0 专项执行规则
 建立平面图和固定主广角，标注门窗家具坐标及尺度参照；生活痕迹须符合人物身份和剧情时间。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Production design
+
+Map rooms, doors, windows, furniture, era and palette from approved views. Return camera-specific set notes with invariant landmarks. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

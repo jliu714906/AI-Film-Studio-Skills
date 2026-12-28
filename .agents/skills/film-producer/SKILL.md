@@ -1,6 +1,6 @@
 ---
 name: film-producer
-description: "制片岗位技能：统筹排期、预算、额度、资源和交付。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "制片岗位技能：统筹排期、预算、额度、资源和交付。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Production planning / Estimate shots, running time, resources, costs and dependencies."
 ---
 # 制片
 
@@ -34,3 +34,7 @@ description: "制片岗位技能：统筹排期、预算、额度、资源和交
 ## V2.0 专项执行规则
 记录每镜预计与实际额度、依赖及重做原因；无明确免费余额时仅做文本准备。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Production planning
+
+Estimate shots, running time, resources, costs and dependencies. Separate confirmed free quota from unknown costs. Return a schedule and risk register. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

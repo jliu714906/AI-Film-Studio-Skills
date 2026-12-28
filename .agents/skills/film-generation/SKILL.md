@@ -1,6 +1,6 @@
 ---
 name: film-generation
-description: "AI镜头生成岗位技能：将镜头卡转为视频提示词、生成测试镜头并管理重试。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "AI镜头生成岗位技能：将镜头卡转为视频提示词、生成测试镜头并管理重试。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Shot generation / Convert approved shot cards into prompts with fixed references, motion and exclusions."
 ---
 # AI镜头生成
 
@@ -34,3 +34,7 @@ description: "AI镜头生成岗位技能：将镜头卡转为视频提示词、�
 ## V2.0 专项执行规则
 镜头提示词分冻结资产、起始状态、动作节拍、结束状态、机位光影及负面约束；一次仅改一个关键变量，先检查平台能力和免费余额。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Shot generation
+
+Convert approved shot cards into prompts with fixed references, motion and exclusions. Pilot risky interactions before batching. Log versions and retries. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

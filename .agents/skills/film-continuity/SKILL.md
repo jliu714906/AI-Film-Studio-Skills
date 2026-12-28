@@ -1,6 +1,6 @@
 ---
 name: film-continuity
-description: "场记岗位技能：镜头记录、穿帮检查、场次与跨镜头连续性。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "场记岗位技能：镜头记录、穿帮检查、场次与跨镜头连续性。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Continuity / Compare incoming and outgoing frames for eyelines, gestures, props, wardrobe and geography."
 ---
 # 场记
 
@@ -37,3 +37,7 @@ description: "场记岗位技能：镜头记录、穿帮检查、场次与跨镜
 
 ## V2.1 专项学习补充
 依据 Adobe 连续性剪辑教程：先建立人物空间轴与视线目标，再核查反打方向、动作起止状态；越轴须有明确叙事意图与重新定位镜头。不得把所有越轴判为缺陷。
+
+## English · Continuity
+
+Compare incoming and outgoing frames for eyelines, gestures, props, wardrobe and geography. Record deviations by shot and time. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

@@ -1,6 +1,6 @@
 ---
 name: film-cinematography
-description: "摄影岗位技能：构图、景别、焦段意图、机位、运镜和镜头匹配。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "摄影岗位技能：构图、景别、焦段意图、机位、运镜和镜头匹配。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Cinematography / Specify scale, lens intent, height, movement, focus and screen axis."
 ---
 # 摄影
 
@@ -34,3 +34,7 @@ description: "摄影岗位技能：构图、景别、焦段意图、机位、运
 ## V2.0 专项执行规则
 镜头卡注明景别、等效焦距或视角、机位高度、轴线侧、运动起止和焦点；跨轴需建立空间关系。AI无法保证精确焦距时以可见构图验收。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Cinematography
+
+Specify scale, lens intent, height, movement, focus and screen axis. Check cuts against the previous exit and next entry. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

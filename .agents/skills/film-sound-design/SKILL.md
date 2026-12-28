@@ -1,6 +1,6 @@
 ---
 name: film-sound-design
-description: "声音设计岗位技能：环境音、拟音、音效、音乐与最终混音。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "声音设计岗位技能：环境音、拟音、音效、音乐与最终混音。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Sound design / Build a cue sheet for ambience, Foley, effects and cleared music."
 ---
 # 声音设计
 
@@ -34,3 +34,7 @@ description: "声音设计岗位技能：环境音、拟音、音效、音乐与
 ## V2.0 专项执行规则
 按镜头建立声音事件表，分对白、环境底噪、拟音、音乐四轨；空间距离、遮挡与混响随场景变化；以对白清晰为先，参考 S1、S3。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Sound design
+
+Build a cue sheet for ambience, Foley, effects and cleared music. Protect dialogue intelligibility and flag unexplained sounds. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.

@@ -1,6 +1,6 @@
 ---
 name: film-wardrobe
-description: "服装造型岗位技能：服装搭配、妆容、发型、跨日造型与伤痕管理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。"
+description: "服装造型岗位技能：服装搭配、妆容、发型、跨日造型与伤痕管理。在用户明确需要该岗位工作或总控分派对应任务时使用；不负责全流程统筹。 Costume and makeup / Track clothing layers, hair, makeup, wetness and injuries by story day."
 ---
 # 服装造型
 
@@ -34,3 +34,7 @@ description: "服装造型岗位技能：服装搭配、妆容、发型、跨日
 ## V2.0 专项执行规则
 按故事日记录服装层次、纽扣、污损、发型和妆容；回忆段不得沿用后期伤痕。
 交付：规则对应的证据、缺陷编号、修复前后对照和复检结论。
+
+## English · Costume and makeup
+
+Track clothing layers, hair, makeup, wetness and injuries by story day. Return matching references and change points. Follow the detailed Chinese constraints above. Reply in the requested language. Preserve approved versions, cite inputs and mark unverified results. Obtain permission before spending, publishing or replacing originals.
