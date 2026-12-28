@@ -2,26 +2,52 @@
 
 import sys
 from pathlib import Path
-from install import HOSTS, choose, run
+from install import ACTIONS, HOSTS, VERSION, choose, run
+
+
+def main():
+    print(f'AI 影视工作室 / AI Film Studio v{VERSION}')
+    raw = input('项目路径 / Existing project folder: ').strip()
+    if len(raw) >= 2 and raw[0] == raw[-1] and raw[0] in ("'", '"'):
+        raw = raw[1:-1]
+    if not raw.strip():
+        raise ValueError('Missing project path')
+    project = Path(raw).expanduser().resolve()
+    if not project.is_dir():
+        raise ValueError(f'Project not found: {project}')
+    try:
+        default = choose(project, 'auto')
+    except ValueError:
+        default = ''
+    hint = f' [{default}]' if default else ''
+    host = input(' / '.join(HOSTS) + hint + ': ').strip().lower() or default
+    if host not in HOSTS:
+        raise ValueError('Unknown host')
+
+    suggested = run(project, host, 'plan')
+    print('plan 预检 / install 安装 / verify 校验 / update 更新 / uninstall 卸载')
+    action = input(f'操作 / Action [{suggested}]: ').strip().lower() or suggested
+    if action not in ACTIONS:
+        raise ValueError('Unknown action')
+    if action == 'plan':
+        return
+    if action != 'verify':
+        print(action, host, project/HOSTS[host]/'skills')
+        if input('确认 / Continue? [y/N] ').strip().lower() != 'y':
+            print('已取消 / Cancelled')
+            return
+    run(project, host, action, quiet=True)
+    if action in ('install', 'update'):
+        run(project, host, 'verify', quiet=True)
+        print('校验通过，请重新打开项目 / Verified. Reopen the project.')
+    else:
+        print(action, 'OK')
+
 
 if __name__ == '__main__':
     try:
-        raw = input('项目路径 / Existing project folder: ').strip().strip('"')
-        if not raw:
-            raise ValueError('Missing project path')
-        project = Path(raw).expanduser().resolve()
-        try:
-            host = choose(project, 'auto')
-        except ValueError:
-            host = input(' / '.join(HOSTS) + ': ').strip().lower()
-        if host not in HOSTS:
-            raise ValueError('Unknown host')
-        action = input('install [Enter] / verify / update / uninstall: ').strip() or 'install'
-        if action not in ('install','verify','update','uninstall'):
-            raise ValueError('Unknown action')
-        print(action, host, project/HOSTS[host]/'skills')
-        if input('确认 / Continue? [y/N] ').lower() == 'y':
-            run(project, host, action)
-            print('OK')
+        main()
+    except (EOFError, KeyboardInterrupt):
+        sys.exit('\n已取消 / Cancelled')
     except (ValueError, OSError) as error:
         sys.exit(f'Stopped: {error}')

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>$title · $episode 分镜单</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192e32;--muted:#4f6365;--paper:#faf8f2;--line:#cdd3c9;--rust:#a43c22;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,footer{background:#142e33;color:#fbf5e9}
+.wrap{width:min(960px,90%);margin:auto}
+.top,.facts,li,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top{justify-content:space-between;padding:20px 0;border-bottom:1px solid #ffffff40;font:14px/1.6 var(--mono)}
+.brand{font-weight:bold;letter-spacing:.1em}
+.brand::before{content:"";display:inline-block;width:34px;height:12px;margin-right:12px;background:repeating-linear-gradient(-60deg,#f39d6a 0 5px,transparent 5px 9px)}
+h1,h2,h3{font-family:Georgia,"Noto Serif CJK SC","Songti SC",serif;line-height:1.35}
+h1{margin:30px 0 12px;font-size:clamp(32px,5vw,54px);letter-spacing:.03em}
+header p{margin:0;max-width:45em;color:#dce5df}
+.facts{padding:22px 0 30px;font:14px/1.7 var(--mono);gap:10px 24px}
+.facts b{color:#ffb283}
+.bar{justify-content:space-between;margin:24px 0 10px;font-size:14px}
+nav{display:flex;gap:4px;overflow:auto;padding:3px}
+a{color:inherit}
+nav a{padding:12px 14px;background:#dfe9df;text-decoration:none;white-space:nowrap;font:14px/1.6 var(--mono);border-top:4px solid #44766d}
+nav a:nth-child(3n+2){background:#f3e2cb;border-color:#bc6c39}
+nav a:nth-child(3n){background:#dfe5e7;border-color:#4b6672}
+nav a:hover,nav a:focus{background:var(--ink);color:white}
+nav b{margin-right:8px}
+article{display:grid;grid-template-columns:165px minmax(0,1fr);margin-top:28px;padding:30px 0 6px;border-top:1px solid var(--line)}
+article:target{border-color:var(--rust)}
+.slate{font:14px/1.6 var(--mono);color:var(--muted)}
+.slate strong,.slate span{display:block}
+.slate div{margin-bottom:8px}
+.slate span{margin-bottom:22px}
+.number{font:50px/1 Georgia,serif;color:var(--rust)}
+h2{margin:0 0 18px;font-size:26px}
+dl{display:grid;grid-template-columns:50px 1fr;gap:9px 10px}
+dt{font-size:14px;color:var(--muted);padding-top:2px}
+dd{margin:0;white-space:pre-wrap}
+.refs,small{font:13px/1.7 var(--mono);color:var(--muted)}
+details{padding:10px 16px;background:#eceee5;border-left:3px solid #698c80}
+details p{white-space:pre-wrap}
+summary,button{cursor:pointer;font-weight:bold;font-size:14px}
+button{background:var(--ink);border:0;color:white;padding:9px 14px}
+.issue{color:var(--rust);font-weight:600}
+section{margin:44px 0;padding:24px 0 0;border-top:2px solid var(--ink)}
+ul{list-style:none;margin:0;padding:0}
+li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+li strong{font:600 14px var(--mono);min-width:120px}
+li small{margin-left:auto}
+footer{padding:20px 0;font-size:14px}
+@media(max-width:680px){
+article{grid-template-columns:1fr;gap:16px;padding-top:18px}
+.slate{display:flex;flex-wrap:wrap;gap:1px 12px;align-items:center;font-size:12px}
+.slate span,.slate div{margin:0}.slate br{display:none}.slate div:last-child{width:100%}.slate div:last-child::before{content:"时段　"}
+.number{font-size:30px}h2{font-size:23px}dl{grid-template-columns:36px 1fr}
+nav a{white-space:normal;min-width:92px;padding:7px;font-size:12px}nav b,nav span{display:block}
+li strong{min-width:auto}}
+@media print{
+header,footer{background:none;color:black}
+header p,.facts b{color:black}
+article,li{break-inside:avoid}
+nav,button,summary{display:none}
+body{font-size:11pt}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<div class="top"><span class="brand">AI 影视工作室　/　分镜单</span><span>$project　·　$episode</span></div>
+<h1>$title</h1><p>$brief</p>
+<div class="facts"><b>$stage</b><span>$duration</span><span>$fps fps</span><span>$frames 帧</span><span>$count 镜</span></div>
+</div></header>
+<main class="wrap">
+<div class="bar"><strong>镜头索引　↘</strong><span>已批 $approved / $count　·　开放 P0 / P1 共 $blockers 项</span></div>
+<nav aria-label="按镜号跳转">$timeline</nav>
+$cards
+<section><h2>资产与版本</h2><ul>$register</ul></section>
+</main>
+<footer><div class="wrap">已有审批记录　$approvals　·　帧区间不含出点。状态来自台账，媒体及批准记录仍需核实。　<a href="#top">回到索引 ↑</a></div></footer>
+<script>
+for (const button of document.querySelectorAll('details button')) {
+  if (!navigator.clipboard) continue;
+  button.hidden = false;
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(button.previousElementSibling.textContent);
+      button.textContent = '已复制';
+    } catch { button.textContent = '请选中文字复制'; }
+    setTimeout(() => button.textContent = '复制提示词', 2000);
+  };
+}
+let closed = [];
+window.addEventListener('beforeprint', () => {
+  closed = [...document.querySelectorAll('details:not([open])')];
+  for (const d of closed) d.open = true;
+});
+window.addEventListener('afterprint', () => { for (const d of closed) d.open = false; });
+</script>
+</body></html>
