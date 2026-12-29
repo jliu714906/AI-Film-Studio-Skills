@@ -1,0 +1,6 @@
+Setup.cmd -text whitespace=cr-at-eol
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+Setup.command text eol=lf
